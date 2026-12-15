@@ -15,5 +15,6 @@
 | slidelab-business-text | https://github.com/Zondalor25/slidelab-business-text (перенесён) | см. licenses/ внутри |
 | stop-slop | https://github.com/hardikpandya/stop-slop | MIT |
 | infostyle | https://github.com/artgas1/infostyle-skill | MIT |
+| design-dna | https://github.com/zanwei/design-dna | MIT |
 
 Репозиторий приватный: у части источников нет лицензии, публично их выкладывать нельзя.
