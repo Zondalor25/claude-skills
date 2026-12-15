@@ -16,5 +16,7 @@
 | stop-slop | https://github.com/hardikpandya/stop-slop | MIT |
 | infostyle | https://github.com/artgas1/infostyle-skill | MIT |
 | design-dna | https://github.com/zanwei/design-dna | MIT |
+| huashu-design | https://github.com/alchaincyf/huashu-design (коммит 43dc901) | MIT; папка assets/style-specimens/xhs/_kit/stickers — PolyForm Shield 1.0.0 |
+| alirezarezvani-marketing | https://github.com/alirezarezvani/claude-skills, папка marketing-skill (коммит 40b19f3): ad-creative, page-cro, popup-cro, seo-audit, schema-markup, local-seo-manager, marketing-context | MIT |
 
 Репозиторий приватный: у части источников нет лицензии, публично их выкладывать нельзя.
