@@ -20,5 +20,6 @@
 | alirezarezvani-marketing | https://github.com/alirezarezvani/claude-skills, папка marketing-skill (коммит 40b19f3): ad-creative, page-cro, popup-cro, seo-audit, schema-markup, local-seo-manager, marketing-context | MIT |
 | last30days | https://github.com/mvanhorn/last30days-skill (коммит 527ea29) | MIT |
 | daymade-deep-research | https://github.com/daymade/claude-code-skills, папка deep-research (коммит 79fc653); в SKILL.md имя изменено на deep-research-daymade | MIT |
+| 199-deep-research | https://github.com/199-biotechnologies/claude-deep-research-skill (коммит f2f2c0f); в SKILL.md имя изменено на deep-research-199 | в README источника указана MIT, файла LICENSE в репозитории нет |
 
 Репозиторий приватный: у части источников нет лицензии, публично их выкладывать нельзя.
