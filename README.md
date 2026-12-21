@@ -22,5 +22,6 @@
 | daymade-deep-research | https://github.com/daymade/claude-code-skills, папка deep-research (коммит 79fc653); в SKILL.md имя изменено на deep-research-daymade | MIT |
 | 199-deep-research | https://github.com/199-biotechnologies/claude-deep-research-skill (коммит f2f2c0f); в SKILL.md имя изменено на deep-research-199 | в README источника указана MIT, файла LICENSE в репозитории нет |
 | imbad0202-academic-research-skills | https://github.com/imbad0202/academic-research-skills (коммит 8ecb7a1): deep-research, academic-paper, academic-paper-reviewer, academic-pipeline, sr-screener и общая папка shared; хуки плагина не включены | CC BY-NC 4.0 (только некоммерческое использование, автор Cheng-I Wu) |
+| redaktura-skills | https://github.com/N1arko/redaktura-skills (коммит a085bdc, версия 0.5.0): redpolitika, redaktura, statya, post, promo, ux-copy, design; без изменений. Авторы: Людмила Сарычева (https://gladlax.ru), Никита Архипов (https://niar42.com) | CC BY 4.0 |
 
 Репозиторий приватный: у части источников нет лицензии, публично их выкладывать нельзя.
