@@ -29,5 +29,6 @@
 | ffmpeg-skill | https://github.com/kajisho5/ffmpeg-skill (коммит 6e452fe, версия 4.40.44) | MIT |
 | ae-editable-project | https://github.com/AnmolChandiok/claude-after-effects-skill (коммит b224071) | MIT |
 | own-skills | свои: html5-ad-banner (HTML5-баннеры под рекламные сети), marketplace-cards (карточки Wildberries и Ozon) | MIT |
+| higgsfield-skills | https://github.com/higgsfield-ai/skills (коммит 2700040), 9 скиллов для генерации фото и видео через Higgsfield CLI | MIT |
 
 Репозиторий приватный: у части источников нет лицензии, публично их выкладывать нельзя.
